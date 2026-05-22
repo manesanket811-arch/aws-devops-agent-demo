@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($env:AWS_PROFILE = \"008971658598_ccoe-administrator-dev\"; aws devops-agent list-associations --agent-space-id 9c2beccf-4d48-4d68-82e5-0ee69ecde3e3 --region eu-west-1 2>&1)",
+      "PowerShell($env:AWS_PROFILE = \"008971658598_ccoe-administrator-dev\"; aws lambda get-function-configuration --function-name devops-agent-demo-payment-service --region eu-west-1 --no-verify-ssl --query 'Environment.Variables.DD_API_KEY' 2>&1)"
+    ]
+  }
+}

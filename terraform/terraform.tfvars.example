@@ -1,0 +1,18 @@
+# AWS DevOps Agent Demo — Terraform Variables
+# ─────────────────────────────────────────────
+# Copy this file to terraform.tfvars and fill in your values
+
+# AWS Configuration
+aws_region  = "us-east-1"  # Must be a region supported by AWS DevOps Agent
+project_name = "devops-agent-demo"
+
+# Datadog Integration (optional)
+# Leave empty ("") to skip Datadog monitoring
+# Get these from: https://app.datadoghq.com/organization/settings/api-keys
+datadog_api_key = ""
+datadog_app_key = ""
+
+# Slack Integration (optional)
+# Leave empty ("") to skip Slack notifications
+# Create an incoming webhook at: https://api.slack.com/apps
+slack_webhook_url = ""
